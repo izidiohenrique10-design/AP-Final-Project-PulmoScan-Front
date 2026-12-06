@@ -6,6 +6,7 @@ npm install
 npm run dev        # http://localhost:5173
 ```
 Backend FastAPI em http://127.0.0.1:8000 (configurável em `.env` → `VITE_API_URL`).
+<<<<<<< HEAD
 
 ## Rotas (hash)
 | Rota | Tela |
@@ -54,3 +55,5 @@ Edição de cadastros, cadastro/visualização de exames e upload de fotos nesta
 
 ### Atenção: inconsistência encontrada no backend enviado
 No código do backend fornecido, `src/modules/exams/models.py` declara o campo `img_path`, enquanto `src/modules/exams/service.py` cria o registro usando `image_path` e `src/modules/exams/schemas.py` também expõe `image_path`. Essa divergência precisa ser alinhada no backend para garantir que o `POST /exams/` persista e devolva a imagem corretamente. O frontend envia os campos do endpoint conforme `src/modules/exams/routes.py`; não alterei o backend nesta entrega.
+=======
+>>>>>>> c2db8ebb742738cc9d71623cf1fa0162f1593b53
